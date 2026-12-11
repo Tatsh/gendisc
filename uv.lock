@@ -1700,11 +1700,11 @@ wheels = [
 
 [[package]]
 name = "python-fsutil"
-version = "0.18.0"
+version = "0.19.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c5/4f/fdbc77194c5fb58fbfe68e98548834f44da9855a7d6d02e6af075d740acd/python_fsutil-0.18.0.tar.gz", hash = "sha256:37d4bcff4f731fbc94566a1cc3f43817c0260d7c687d44f2ff535bb5c10c7985", size = 33278, upload-time = "2026-10-08T14:31:06.541Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/90/11/3cba5b74e8154636592065d3a98662457785cf6c2bebc29b82e16041839e/python_fsutil-0.19.0.tar.gz", hash = "sha256:6c36f2d97d71b0c6cd3c58ccea622b2c78f97e708a76e37d85fd3d4d246b0e7c", size = 36874, upload-time = "2026-11-27T21:12:48.753Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/6c/ee141fe6ca8b4dff20f2d6c282d3ebd69e6994343de811ce76243fafd139/python_fsutil-0.18.0-py3-none-any.whl", hash = "sha256:0d3836f8d3b728f1c53ba3db4f895215733976712931f47fb2c598106e1e07cb", size = 21822, upload-time = "2026-10-08T14:31:04.829Z" },
+    { url = "https://files.pythonhosted.org/packages/70/c8/eaafdd70803d18b24d2c4f79332cf6f36c59a6c9085ae82521cfb7b9cb6e/python_fsutil-0.19.0-py3-none-any.whl", hash = "sha256:20781f6441627962622224c08df196ed395ad648216237253c51a8ff02aeaf95", size = 22927, upload-time = "2026-11-27T21:12:47.451Z" },
 ]
 
 [[package]]
