@@ -123,7 +123,7 @@ async def _file_size(filepath: str,
             log.debug('Getting file size for `%s`.', filepath)
             return await run_sync(get_file_size, filepath)
         except OSError:
-            if Path(filepath).is_dir():  # ruff:ignore[blocking-path-method-in-async-function]
+            if Path(filepath).is_dir():  # ruff:ignore[blocking-path-call-in-async-function]
                 # On cifs with 'unix' option, directories get reported as files from walk().
                 _warn_buggy_fs_once(filepath)
                 return await get_dir_size(filepath, progress=progress)
@@ -178,7 +178,7 @@ async def get_dir_size(path: str, *, progress: SizeProgress | None = None) -> in
     NotADirectoryError
         If ``path`` is not a directory.
     """
-    if not isdir(path):  # ruff:ignore[blocking-path-method-in-async-function, os-path-isdir]
+    if not isdir(path):  # ruff:ignore[blocking-path-call-in-async-function, os-path-isdir]
         raise NotADirectoryError
     size = 0
     semaphore = asyncio.Semaphore(_STAT_CONCURRENCY)
